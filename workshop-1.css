@@ -1,0 +1,31 @@
+.title {
+  font-weight: 700;
+  color: blue;
+  font-size: 14px;
+  box-sizing: border-box;
+  margin: 0px 0px 12px;
+}
+
+.body-1 {
+  font-size: 36px;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-weight: 700px;
+  line-height: 1.2;
+  color: rgb(15, 23, 42);
+  box-sizing: border-box;
+  margin: 0px 0px 12px;
+}
+
+.body-2 {
+  box-sizing: border-box;
+  margin: 0px 0px 20px;
+  font-size: 14px;
+  color: gray;
+}
+
+.body-3 {
+  box-sizing: border-box;
+  margin: 0px;
+  line-height: 1.7;
+  color: black;
+}
